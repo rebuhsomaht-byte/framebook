@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="orb" cx="72%" cy="22%" r="68%">
+      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.42" />
+      <stop offset="52%" stop-color="#1a1714" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06070a" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#e5a454" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#e5a454" stop-opacity="0.38" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#06070a" />
+  <rect width="512" height="512" rx="116" fill="url(#orb)" />
+  <!-- Subtle analytical grid -->
+  <g stroke="#f4efe6" stroke-opacity="0.09" stroke-width="1.5">
+    <line x1="86" y1="0" x2="86" y2="512" />
+    <line x1="426" y1="0" x2="426" y2="512" />
+    <line x1="0" y1="116" x2="512" y2="116" />
+    <line x1="0" y1="396" x2="512" y2="396" />
+    <circle cx="256" cy="256" r="158" fill="none" stroke-dasharray="6 10" />
+  </g>
+  <!-- 3D Liquid Glass Frame -->
+  <rect x="108" y="108" width="296" height="296" rx="56" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.5" />
+  <!-- Viewfinder Corners -->
+  <g stroke="#e5a454" stroke-width="4" fill="none" stroke-linecap="square">
+    <path d="M84 148 L84 84 L148 84" />
+    <path d="M364 84 L428 84 L428 148" />
+    <path d="M84 364 L84 428 L148 428" />
+    <path d="M364 428 L428 428 L428 364" />
+  </g>
+  <!-- Serif Editorial F -->
+  <text x="256" y="328" text-anchor="middle" fill="#f4efe6" font-family="Times New Roman, Times, Georgia, serif" font-size="228" font-weight="400">F</text>
+  <circle cx="328" cy="184" r="11" fill="#e5a454" />
+</svg>
